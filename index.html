@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إلى عائشة</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #0b0d14;
+      color: #f3f4f8;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 680px;
+      background: #131724;
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+    }
+    pre.ascii {
+      margin: 0 0 20px;
+      direction: ltr;
+      text-align: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: clamp(10px, 2.2vw, 14px);
+      line-height: 1.25;
+      color: #9bb4ff;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 1.8s ease, transform 1.8s ease;
+      overflow-x: auto;
+    }
+    pre.ascii.open {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 1.35rem;
+      color: #fff;
+    }
+    .letter {
+      font-size: 1.05rem;
+      line-height: 2;
+      color: #e6e9f2;
+      white-space: pre-line;
+      opacity: 0;
+      transition: opacity 2.4s ease 0.6s;
+    }
+    .letter.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <pre class="ascii" id="env">
+    ________________________________________
+   |\                                      /|
+   | \  . . . . . . . . . . . . . . . . . / |
+   |  \__________________________________/  |
+   |   |        \   _   /        |   |
+   |   |         \ ( ) /         |   |
+   |   |          \___/          |   |
+   |   /                         \   |
+   |__/___________________________\__|
+    </pre>
+    <h1>إلى عائشة</h1>
+    <div class="letter" id="letter">احبك احبك ماعرف شقولك والله بس ابي اقدم لك الرسالة بشكل غير عن كل مره ابي اغير لك تذكرين اليوم الي قلت لك برسلك ثلاث وجا اليوم ذا وكنت اجمع افكار كيف اقدمها لك يعلم الله ماعرف شقولك والله غير أني والله احبك ياعائشة والله محظوووظ فييك واقسم بالله ياحظنا فيك وياحظ قلبي فيك والله ياحظه بأنسانه كل وقتها له وكل مابي سند لقيتك جنبي دايم والله ياجعلني مأخذلك ولا يوم ولا بغيب عنك ولا ببعد والله مثل مابقيتي سند لي انا سندك للنهاية والله ماعرف اذا الرسالة بتعجبك ياعيوش بس اتمنى تعجبك والله وبتعلم لغات البرمجة كلها علشان اقدم لك الرسالة بشكل افضل واحلى من المعتاد واعتذر ياعيوش ان كانت الرسالة قصيره والله والله اعتذر بس جالس اسوي الفكره والله وابي اخلص كل شي قبل تصحين بس والله وحشتيني ابي اكتب كل شي علشان ابي اشوف رده فعلك والله ابي افضى لك ياحظنناا فييك ياعائشة والله احبك والله احبك وحرفيا جالس اسوي لك اشياء بتشوفينها بعدين والله لانها تحتاج والله وقت مره طويل ياعيوش بس يارب الرسالة تكون كبيره زي ماتعودتي مابي شي يتغير ابي اكون نفسه حسين الي عرفتيه من النوت والله مابي شي يتغير عليك والله ياجعلني ماخذلك والله وياجعلني مافقدك والله وافقد صوتك والله لو تدرين يوم سمعته والله قفلت جوالي كله من التوتر والله وخذيت غرفه بعيده عن اهلي حتى علشان اسمع صوتك بشكل عالي وبدون سماعات علشان بس اسمع كلمت توت منك والله ياجعلني مافقدك والله ولا افقد ضحكتك والله عائشة والله احبك ياعائشة واقسم بالله احبك ياعائشة كل شي عائشة عائشة عائشة كل شي انتي كل الناس عائشة الكل بالكل ماعمرك بتتكررين والله لو تلف الدنيا كلها والله مالقى مثلك واقسم بالله</div>
+  </main>
+  <script>
+    requestAnimationFrame(() => {
+      document.getElementById("env").classList.add("open");
+      document.getElementById("letter").classList.add("show");
+    });
+  </script>
+</body>
+</html>
